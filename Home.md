@@ -1,6 +1,6 @@
-Welcome to the BigVentories wiki!
+Welcome to the StoragePlus wiki!
 
-With BigVentories, you can store your items in much larger and more efficient inventories than vanilla. 
+With StoragePlus, you can store your items in much larger and more efficient inventories than vanilla. 
 
 There are _three_ types of storages:
 
